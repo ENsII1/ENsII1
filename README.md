@@ -1,16 +1,33 @@
-## Hi there 👋
+# Enes Zeybek | Cyber Security Technologies Student
+I am a Cyber Security Technologies Student at KAPADOKYA UNIVERSITY
+### Academic Background and Skills (Akademik Geçmiş ve Beceriler)
+Öğrenim sürecimde edindiğim temel yetkinlikler şunlardır:
 
-<!--
-**ENsII1/ENsII1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+-   **Programming Fundamentals:** İlk yıl **C** dili ile programlama mantığını öğrendim. Bu yıl ise **Python**, **C#**, **HTML**, **CSS** ve **JavaScript** ile web ve uygulama geliştirme temellerini alıyorum.
+-   **System Administration:** **Linux** işletim sisteminin temel komutlarına ve **system management** prensiplerine hakimim.
+-   **Software Development:** **System Analysis and Design** dersinde yazılım geliştirme süreçlerini ve proje analizi aşamalarını öğrendim.
+-   **Cyber Security Focus:** Bu dönem **Cryptography** (Kriptografi) dersi ile siber güvenlik alanındaki ilk teknik bilgileri edinmeye başladım.
 
-Here are some ideas to get you started:
+### Current Focus (Güncel Odak Noktam)
+-   **Deep Dive:** Öğrendiğim programlama dilleri (**Python**, **C#**) ile güvenlik otomasyonu (**Security Automation**) ve script yazma pratiklerini birleştirmeye odaklanıyorum.
+-   **Exploration:** **Penetration Testing** ve **Network Security** kavramlarını kendi lab ortamımda uygulamalı olarak keşfediyorum.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technologies and Tools
+
+| Category (Kategori) | Competencies (Yetkinlikler) |
+| :--- | :--- |
+| **Programming/Scripting** | Python, C, C#, HTML, CSS, JavaScript, Bash |
+| **Operating Systems** | Linux (Ubuntu, Debian), Windows Server |
+| **Cyber Security** | Cryptography, System Analysis, System Management |
+
+---
+
+### Contact Information (İletişim)
+-   **Email:** eneszeybek997@gmail.com
+-   **LinkedIn:** 
+
+---
+
+### GitHub Activity Overview
+
+*This section provides dynamic insights into my code contributions.*

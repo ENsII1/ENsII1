@@ -16,7 +16,7 @@ I am a Cyber Security Technologies Student at KAPADOKYA UNIVERSITY
 
 | Category (Kategori) | Competencies (Yetkinlikler) |
 | :--- | :--- |
-| **Programming/Scripting** | Python, C, C#, HTML, CSS, JavaScript, Bash |
+| **Programming/Scripting** | Python, C, C#, HTML, CSS, JavaScript, Arduino |
 | **Operating Systems** | Linux (Ubuntu, Debian), Windows Server |
 | **Cyber Security** | Cryptography, System Analysis, System Management |
 
